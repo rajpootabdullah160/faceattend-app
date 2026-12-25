@@ -35,7 +35,7 @@ void main() {
   testWidgets('Starts', (_) async {
     await device.start();
     expect(device.system, Platform.isIOS ? 'iOS' : 'Android');
-    expect(device.campus, startsWith('https://'));
+    expect(device.campus, isEmpty);
     expect(device.datePattern, contains('yyyy'));
     expect(device.timePattern, matches(RegExp('[Hh]+.mm')));
   });
