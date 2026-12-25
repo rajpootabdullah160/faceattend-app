@@ -1,0 +1,14 @@
+{
+  "name": "faceattend-campus",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests.mjs && node directory-test.mjs && node new-test.mjs && node dashboard-test.mjs && node upgrade-test.mjs && node turso-test.mjs && node move-test.mjs",
+    "demo": "node scripts/demo.mjs",
+    "move": "node scripts/move.mjs",
+    "secrets": "node scripts/secrets.mjs"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0"
+  }
+}

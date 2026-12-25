@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node -e \"require('fs').cpSync('dashboard','public/admin',{recursive:true})\"",
+  "outputDirectory": "public",
+  "regions": ["bom1"],
+  "functions": { "api/index.js": { "includeFiles": "drizzle/**", "maxDuration": 30 } },
+  "rewrites": [{ "source": "/", "destination": "/api" }]
+}

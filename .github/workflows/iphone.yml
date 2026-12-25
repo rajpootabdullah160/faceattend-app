@@ -1,0 +1,65 @@
+# Builds the iPhone app on GitHub's Mac. The .ipa is unsigned: Sideloadly signs it with an Apple ID.
+name: iPhone app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['lib/**', 'ios/**', 'assets/**', 'integration_test/**', 'pubspec.*', '.github/workflows/iphone.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: iphone
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Get Flutter
+        run: |
+          git clone --quiet --depth 1 --branch 3.47.4 https://github.com/flutter/flutter.git "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
+
+      - name: Check the code
+        run: |
+          xcodebuild -version
+          flutter pub get
+          flutter analyze
+
+      - name: Get the face engine
+        run: sh ios/get_engine.sh
+
+      - name: Build the app
+        run: flutter build ios --release --no-codesign
+
+      - name: Pack the .ipa
+        run: |
+          mkdir -p out/Payload
+          cp -R build/ios/iphoneos/Runner.app out/Payload/
+          for model in tiny_face_detector face_landmark_68 face_recognition ssd_mobilenetv1 anti_spoof; do
+            test -s "out/Payload/Runner.app/Frameworks/App.framework/flutter_assets/assets/models/$model.onnx"
+          done
+          cd out && zip -qry FaceAttend-6.4-iphone.ipa Payload && ls -la
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FaceAttend-iphone
+          path: out/FaceAttend-6.4-iphone.ipa
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Test on an iPhone simulator
+        run: |
+          id=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          phones = [d for r, l in json.load(sys.stdin)['devices'].items() if 'iOS' in r for d in l if 'iPhone' in d['name']]
+          print(phones[-1]['udid'])")
+          xcrun simctl boot "$id"
+          xcrun simctl bootstatus "$id" -b
+          flutter test integration_test/device_test.dart -d "$id"

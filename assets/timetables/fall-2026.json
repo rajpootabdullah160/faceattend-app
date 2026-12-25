@@ -1,0 +1,6473 @@
+{
+ "title": "Fall 2026",
+ "teachers": [
+  {
+   "name": "Teacher 001",
+   "user": "teacher.001",
+   "courses": [
+    {
+     "id": "e85130791f31db1699f6",
+     "name": "CYC350 Topics in Cyber Security I (Web Technologies)",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "5a9392784e07eb40cfb3",
+     "name": "CSC303 Mobile Application Development",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "369d8e27270351b658b1",
+     "name": "CSC270 Database Systems Lab",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "76a1bf015f022a01565f",
+     "name": "AIC354 Machine Learning Fundamentals",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "a3820b42d6838e915f0e",
+     "name": "CSC232 Information Security",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 002",
+   "user": "teacher.002",
+   "courses": [
+    {
+     "id": "9e132ee66197b9e31faf",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 003",
+   "user": "teacher.003",
+   "courses": [
+    {
+     "id": "d79909718e8db6c3ff10",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "f41f6a002e492e6b33a1",
+     "name": "CSC232 Information Security",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 004",
+   "user": "teacher.004",
+   "courses": [
+    {
+     "id": "33da0f7a54c3cbc66d31",
+     "name": "CSC418 DevOps for Cloud Computing Lab",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "84f3088065c41ebd6de4",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "ada8bed83c1661b5314b",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b2f08fc939147b2505dc",
+     "name": "AIC380 Artificial Neural Networks and Deep Learning",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "44166a729469821ebea6",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 005",
+   "user": "teacher.005",
+   "courses": [
+    {
+     "id": "63e9343c883784e64071",
+     "name": "CYC386 Secure Software Design and Development Lab",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "da9542a1fdb4e854f0de",
+     "name": "CSC275 Computer Networks Lab",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 006",
+   "user": "teacher.006",
+   "existing": [
+    "earlier.one"
+   ],
+   "courses": [
+    {
+     "id": "83d9a709eeb371f13d4d",
+     "name": "CSC334 Technical and Business Writing",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "b559332feed7570248d2",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "072860a13160b0b5ab08",
+     "name": "CSC417 E-Commerce and Digital Marketing Lab",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "7ea1982dd3ecafccf24c",
+     "name": "CSC232 Information Security",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 007",
+   "user": "teacher.007",
+   "courses": [
+    {
+     "id": "a33ab76b07ef3f33e181",
+     "name": "AIC354 Machine Learning Fundamentals",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "0fa1bfc25509fdb4bf47",
+     "name": "CSC101 Applications of Information and Communication Technologies Lab",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "81f6da899451d213fe4e",
+     "name": "AIC354 Machine Learning Fundamentals Lab",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "efeb9249d3bdca4f9ad7",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "2654ff26653abfc3f55a",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 008",
+   "user": "teacher.008",
+   "courses": [
+    {
+     "id": "4827892566eb11ac447a",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "940e89ffc9768d380853",
+     "name": "CSC312 Introduction to Computer Vision",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "eadae3d9b2af768a8ef4",
+     "name": "AIC365 Natural Language Processing Lab",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "5fa043146d1644bd8124",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "15e113d9176d52da5f31",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 009",
+   "user": "teacher.009",
+   "courses": [
+    {
+     "id": "bae9433b6697afe78c86",
+     "name": "CYC367 Security Analytics and Machine Learning",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "295651e77755e47f9a67",
+     "name": "DSC293 Data Science Fundamentals Lab",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 010",
+   "user": "teacher.010",
+   "courses": [
+    {
+     "id": "1e68c10ed860f47d204c",
+     "name": "CSC303 Mobile Application Development",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "02b50a2e2980c0c19104",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "SP24-BCS",
+     "group": "A",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 011",
+   "user": "teacher.011",
+   "courses": [
+    {
+     "id": "2d8f9fab1c504573080c",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 23",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 012",
+   "user": "teacher.012",
+   "courses": [
+    {
+     "id": "ad7d51c16e1d336da458",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "aaf94beb9919df4270c6",
+     "name": "CSE325 Software Construction and Development Lab",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "253701f07ece988ed52a",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 013",
+   "user": "teacher.013",
+   "courses": [
+    {
+     "id": "5248975acd2a462942ee",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "cdeb3e488edeca6e89e8",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "f29121230b06ab04c375",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "SP24-BCS",
+     "group": "B",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "df562cab563357f107b6",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "444719b4dfbf6a9faa2c",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 014",
+   "user": "teacher.014",
+   "courses": [
+    {
+     "id": "6e401ff7684cf4b431ac",
+     "name": "CSC334 Parallel and Distributed Computing Lab",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "d40a661666566363693b",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 015",
+   "user": "teacher.015",
+   "courses": [
+    {
+     "id": "d828aab0af9b63af619c",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "91f0f8007cc60b6a9c7e",
+     "name": "AIC365 Natural Language Processing",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "8d2d2b128eb8bd94cbdc",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "cb5f2682acb8a1e28cb6",
+     "name": "CSC334 Parallel and Distributed Computing Lab",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 016",
+   "user": "teacher.016",
+   "courses": [
+    {
+     "id": "996ea557c5db9524cb7e",
+     "name": "CSC365 HCI and Computer Graphics Lab",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "d184869617409ade0870",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "251c8c9009ba621ddca4",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "5e18a1629bb17971f0e1",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "cc4cd2f8ff5ef9e47734",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 017",
+   "user": "teacher.017",
+   "courses": [
+    {
+     "id": "8316c93e683bd7ec5037",
+     "name": "CSE482 Automated Software Testing Lab",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "7e50900aa98ecbd65819",
+     "name": "AIC341 Introduction to Computer Vision",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 018",
+   "user": "teacher.018",
+   "existing": [
+    "earlier.two"
+   ],
+   "courses": [
+    {
+     "id": "2dfdedb18b13277a199a",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 6,
+       "time": "12:30"
+      }
+     ]
+    },
+    {
+     "id": "e482cab014a56c3a02f7",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 6,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 019",
+   "user": "teacher.019",
+   "courses": [
+    {
+     "id": "4b1295b764c9f972828a",
+     "name": "CSC101 Applications of Information and Communication Technologies Lab",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "0e9789d58c261dcb41c3",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "3234f195f1a5c34262c5",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 29",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "185cd7035bac48f44252",
+     "name": "CSC291 Software Engineering",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 020",
+   "user": "teacher.020",
+   "courses": [
+    {
+     "id": "54e80edc9ea5c0431a05",
+     "name": "CSC275 Computer Networks",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 021",
+   "user": "teacher.021",
+   "courses": [
+    {
+     "id": "7955fc9a471f4e1ac501",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      },
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "222504055ff1b21f8ab6",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "01c145aa16f55b8fbd8e",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "d8f24f134c31833aff23",
+     "name": "CSC211 Data Structures",
+     "batch": "BSCS",
+     "group": "4R",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 022",
+   "user": "teacher.022",
+   "courses": [
+    {
+     "id": "8230c363e2ebc71103f4",
+     "name": "CYC378 Penetration Testing",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "73bd047d44a04b063596",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "c7a728357bb933735924",
+     "name": "CSC275 Computer Networks",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "2d720581b276f21b6170",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 023",
+   "user": "teacher.023",
+   "courses": [
+    {
+     "id": "52084344ee56ab416e80",
+     "name": "CSC103 Programming Fundamentals Lab",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 024",
+   "user": "teacher.024",
+   "courses": [
+    {
+     "id": "4c196ea154385f975c79",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "949a574409d063cbca2c",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "1859218bdec78293cfc2",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "b150f210cf5bace437f4",
+     "name": "CSC418 DevOps for Cloud Computing",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b252f404e66468c438da",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 025",
+   "user": "teacher.025",
+   "courses": [
+    {
+     "id": "1524036e16c7b4c8ed0e",
+     "name": "AIC372 Knowledge representation and reasoning",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "d0e7b00af510cef86fbb",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "6d52e45be35ac6506edd",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "3d35ba7acaaeb34656d1",
+     "name": "AIC456 Reinforcement Learning",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 026",
+   "user": "teacher.026",
+   "courses": [
+    {
+     "id": "a090a472b5631858bb58",
+     "name": "CSE482 Automated Software Testing Lab",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "bbe242689bffc9c40e15",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "f8d699940aa0055a25c5",
+     "name": "CSC334 Technical and Business Writing",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "eec1fbc3542bdb44cf56",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "ee82bed8c4f8b320aa24",
+     "name": "CSC316 Advanced Database Systems Lab",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 027",
+   "user": "teacher.027",
+   "courses": [
+    {
+     "id": "04e6e39d7ea60feefc35",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "fac1f3ffaf376fda1910",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "BSCS",
+     "group": "4R",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "014424169bdc99088230",
+     "name": "AIC354 Machine Learning Fundamentals Lab",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "f1ec5f1bf9f136a2e286",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 028",
+   "user": "teacher.028",
+   "courses": [
+    {
+     "id": "dea504954dd565148fd8",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "73620e400d3a4b2843cb",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "c1b3ed9a8a21c90b5bb3",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 029",
+   "user": "teacher.029",
+   "courses": [
+    {
+     "id": "90e66293e3f411373066",
+     "name": "DSC327 Data Visualization Techniques",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "2cf2f8d941fcc4bba925",
+     "name": "CSC303 Mobile Application Development",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "66bedc73850ac76001f8",
+     "name": "AIC354 Machine Learning Fundamentals Lab",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "47b4625abb5f41e7a63a",
+     "name": "HUM430 French",
+     "batch": "FA22-BCT",
+     "group": "",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "49f41183a076976d0f1d",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 030",
+   "user": "teacher.030",
+   "courses": [
+    {
+     "id": "f65169a3ece6932e017d",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "80a1234760396b8e1610",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "6f6db59263334b5218a0",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "43ac3feafbc536d6f3be",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 031",
+   "user": "teacher.031",
+   "courses": [
+    {
+     "id": "5d82ab94696a8f22724a",
+     "name": "CSE325 Software Construction and Development",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      },
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 032",
+   "user": "teacher.032",
+   "courses": [
+    {
+     "id": "2c79ae6848613f843e85",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "a5f267e89615e6689d2c",
+     "name": "CSC334 Parallel and Distributed Computing Lab",
+     "batch": "FA22-BCS",
+     "group": "A",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "7c19b66fd5f369543122",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 033",
+   "user": "teacher.033",
+   "courses": [
+    {
+     "id": "e06214c6f851ee2a26e4",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "f78d3beddc1a614ccce8",
+     "name": "CSC103 Programming Fundamentals Lab",
+     "batch": "BSCS",
+     "group": "1R",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "4be23834c44c0a3da64c",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "b0a5bd1ec33b26639ead",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 034",
+   "user": "teacher.034",
+   "courses": [
+    {
+     "id": "42b1aa6e7955ff7837a1",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "f0cea4ebb36d3b795605",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "e23a92a24e9011008ba5",
+     "name": "MTH231 Linear Algebra",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "fe6572d3ac3caccfde86",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "0a3a48aedb58e3caf1db",
+     "name": "CSC303 Mobile Application Development Lab",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 035",
+   "user": "teacher.035",
+   "courses": [
+    {
+     "id": "21b7c9f1d9f166112e67",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "b90a14aa30758c7416a4",
+     "name": "CSC325 Computer Organization & Assembly Language",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      },
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "4a87ab4ad3cbf22773a6",
+     "name": "AIC341 Introduction to Computer Vision Lab",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "f28b954b8fcb84ea1712",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "91b4f3ab562d2f294f10",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 036",
+   "user": "teacher.036",
+   "courses": [
+    {
+     "id": "1cfe372b2dd56e5d3060",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "1e2b44c298c91ee32842",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "d07cdc925d3cb2facb22",
+     "name": "CSC103 Programming Fundamentals Lab",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 23",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 037",
+   "user": "teacher.037",
+   "courses": [
+    {
+     "id": "2d4faee845475c5a2c37",
+     "name": "AIC365 Natural Language Processing",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "59e15ff057c64ef70856",
+     "name": "CSC316 Advanced Database Systems",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "38c8e0e243d1b2028c4e",
+     "name": "CSC418 DevOps for Cloud Computing Lab",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "adbae2723472e07b07ae",
+     "name": "AIC380 Artificial Neural Network and Deep Learning",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 038",
+   "user": "teacher.038",
+   "courses": [
+    {
+     "id": "d69d837e604d6adc88a2",
+     "name": "DSC354 Data Warehousing and Business Intelligence",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "d04e1a44501bfcb5a94a",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "9708b7f3a41621a30122",
+     "name": "CSC334 Parallel and Distributed Computing (DevOps)",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "9de096898615877d775e",
+     "name": "CYC386 Secure Software Design and Development",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "3ee23f35e629ef7a37bd",
+     "name": "AIC270 Programming for Artificial Intelligence Lab",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 039",
+   "user": "teacher.039",
+   "courses": [
+    {
+     "id": "827a9a98df13c976dddf",
+     "name": "ECO484 Project Planning and Monitoring",
+     "batch": "FA22-BCS",
+     "group": "",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "12a4e4620c024588f67c",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "10517fa79b0d7c710586",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 040",
+   "user": "teacher.040",
+   "courses": [
+    {
+     "id": "f2250a0241a8a7e4bff8",
+     "name": "HUM161 Fehm ul Quran I",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "61fcd2cce800938c7e49",
+     "name": "CSC101 Applications of Information and Communication Technologies Lab",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "65cf1afa620f5d8aebd5",
+     "name": "MTH231 Linear Algebra",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "e862ad5c14c4d348991a",
+     "name": "CSC312 Theory of Automata",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 041",
+   "user": "teacher.041",
+   "courses": [
+    {
+     "id": "02194d695e2e4e1ff41a",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "ae2c8645e9786eaccd10",
+     "name": "CSC325 Computer Organization and Assembly Language Lab",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "24a3fb52f3a8d05914ef",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 042",
+   "user": "teacher.042",
+   "courses": [
+    {
+     "id": "97dcddb3e25256ca371a",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "6c819104be939e505bf7",
+     "name": "AIC410 Professional Practices in AI",
+     "batch": "FA22-BAI",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 043",
+   "user": "teacher.043",
+   "courses": [
+    {
+     "id": "9ac48e3b62536282b50d",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "79775c0455509d752425",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "113b1979c987776b87b0",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 044",
+   "user": "teacher.044",
+   "courses": [
+    {
+     "id": "f9204d81f28002b0d10f",
+     "name": "DSC293 Data Science Fundamentals",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "a0b8b407cbac07ef440c",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "499c265328e226bdba47",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 045",
+   "user": "teacher.045",
+   "courses": [
+    {
+     "id": "d80c9405a4cb886d7708",
+     "name": "HUM162 Fehm-e-Quran II",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "2f6521af0c47bf52217b",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "f1c8932f18d6cc4dfbf2",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 046",
+   "user": "teacher.046",
+   "courses": [
+    {
+     "id": "cc9d330f8e5a13c24ad2",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 047",
+   "user": "teacher.047",
+   "courses": [
+    {
+     "id": "fe45f925953529a7011d",
+     "name": "CYC390 Vulnerability Assessment and Reverse Engineering Lab",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "809caa94b07f01898cf2",
+     "name": "DSC354 Data Warehousing and Business Intelligence Lab",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "525fc7a427be48f45812",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 23",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 048",
+   "user": "teacher.048",
+   "courses": [
+    {
+     "id": "cd8d9c8a8fbecaa8169b",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "5d2042ab5e78c7f8232c",
+     "name": "HUM161 Fehm ul Quran I",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 049",
+   "user": "teacher.049",
+   "courses": [
+    {
+     "id": "e2ed4c9bda2e8b4b1b37",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "86f9f4f29d6f9f739061",
+     "name": "CSC325 Computer Organization and Assembly Language",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "53ddb5ef0d5c4ad999d4",
+     "name": "CSE482 Automated Software Testing",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "30013940b8a5c7090140",
+     "name": "CSC325 Computer Organization & Assembly Language",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "859c38a47b417b87b3e7",
+     "name": "CSC334 Parallel and Distributed Computing",
+     "batch": "FA22-BCS",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 050",
+   "user": "teacher.050",
+   "courses": [
+    {
+     "id": "2750175e2906f73d11bc",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "452fa02023a07adb817b",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 051",
+   "user": "teacher.051",
+   "courses": [
+    {
+     "id": "843df935db82d6f01e83",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "8fbf73f5b89f4597c68f",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "d30e41c8b1e86b63bd2a",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "79d720dc419c122e3e25",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "468cb8d9d02f2f5c5b55",
+     "name": "CSC275 Computer Networks Lab",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 052",
+   "user": "teacher.052",
+   "courses": [
+    {
+     "id": "98ea16d7d537bcb2b076",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "e25c76f1b71cdbef095f",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 053",
+   "user": "teacher.053",
+   "courses": [
+    {
+     "id": "531c4318eb75682559c4",
+     "name": "CSC312 Introduction to Computer Vision Lab",
+     "batch": "SP24-BCS",
+     "group": "A",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "ad78d921155883c03b53",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "7239aa6dbba1adbbdbd3",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 054",
+   "user": "teacher.054",
+   "courses": [
+    {
+     "id": "759a8d57ac8070de28ed",
+     "name": "HUM430 French",
+     "batch": "FA22-BCS",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "907bdaef7b39c4a01f46",
+     "name": "CYC205 Introduction to Cyber Security",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "2e3fe5fdd6a373c75561",
+     "name": "CSC241 Object Oriented Programming Lab",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "0d19a2d65f3f1a424fcc",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "8fc79900592fc35f5e55",
+     "name": "CSC325 Computer Organization and Assembly Language Lab",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "64ed663edd2cf0157113",
+     "name": "CSC101 Applications of Information and Communication Technologies Lab",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 055",
+   "user": "teacher.055",
+   "courses": [
+    {
+     "id": "f22a56a4dcc588d1b373",
+     "name": "CSC303 Mobile Application Development",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "13ee4ce962c2ecd49bb9",
+     "name": "CSC103 Programming Fundamentals Lab",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "d1be160a4cacdbc53638",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 056",
+   "user": "teacher.056",
+   "courses": [
+    {
+     "id": "bb0a6e89d70532c05469",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "d49e03714ab17a5df7ae",
+     "name": "CSC325 Computer Organization and Assembly Language Lab",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 057",
+   "user": "teacher.057",
+   "courses": [
+    {
+     "id": "c0b1a3a1ff4d541ebc00",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "afbc851a541413e2a933",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "0b82d650ecd5a07fc870",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 058",
+   "user": "teacher.058",
+   "courses": [
+    {
+     "id": "588b35e78824e8e2f43f",
+     "name": "CSC334 Parallel and Distributed Computing",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "637874f6930d9c134215",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "1966732ff724f1c067ca",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "4b896169eff8af7206a0",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "7bce8bf2fc063fe050c4",
+     "name": "CSE303 Software Design and Architecture",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 059",
+   "user": "teacher.059",
+   "courses": [
+    {
+     "id": "792b7c90d67869fecf8d",
+     "name": "DSC327 Data Visualization Techniques Lab",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "4ae7bc65fc9df5506c18",
+     "name": "AIC354 Machine Learning Fundamentals Lab",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 060",
+   "user": "teacher.060",
+   "courses": [
+    {
+     "id": "000387dc9575e36dad8e",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "BSCS",
+     "group": "3R",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "1cd1b127389706389c9e",
+     "name": "CSC441 Compiler Construction Lab",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "dd5f6522fc827006d4fa",
+     "name": "CSC441 Compiler Construction",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "99b762b8c095935ba128",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "ee092f2d69a2cac29d6b",
+     "name": "AIC354 Machine Learning Fundamentals",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 061",
+   "user": "teacher.061",
+   "courses": [
+    {
+     "id": "d374a3b7f84bf5001ec6",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "59d05d4631094bd21342",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "9548c1ec9a2b457f085c",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 062",
+   "user": "teacher.062",
+   "courses": [
+    {
+     "id": "aa112ad1f0acb77500af",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "e44283d1283b261fa275",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "de572a3848b0eff5a028",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 063",
+   "user": "teacher.063",
+   "courses": [
+    {
+     "id": "893ea50c46a9f3fd5783",
+     "name": "AIC354 Machine Learning Fundamentals",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "ae0b67f2146ab439a023",
+     "name": "ECO484 Project Planning and Monitoring",
+     "batch": "FA22-BDS",
+     "group": "",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "ee2004e3dcd284c467a6",
+     "name": "CYC307 Information Assurance",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "6d20edc337e2df62fb86",
+     "name": "CSC302 Software Quality Engineering",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "2f5c5daee6fd071cd660",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 064",
+   "user": "teacher.064",
+   "courses": [
+    {
+     "id": "fac877a72b3641f5726c",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "714c0604c267a09da149",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "8cfc1a7e878f1de8ca51",
+     "name": "CSC241 Object Oriented Programming Lab",
+     "batch": "BSCS",
+     "group": "3R",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "a82b6ee7892cc5ee52c4",
+     "name": "CSE482 Automated Software Testing",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "0b1c59191842bc298752",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "1ca9ccc27dd89ec27576",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 065",
+   "user": "teacher.065",
+   "courses": [
+    {
+     "id": "ba958f13985ea93f9400",
+     "name": "CSC334 Parallel and Distributed Computing (DevOps) Lab",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "e2892d3f1e390c93f6f9",
+     "name": "CYC365 Network Security",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "4fba936e12b5887d136f",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b51319d84ebe0751ed9a",
+     "name": "CSC337 Advanced Web Technologies",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 066",
+   "user": "teacher.066",
+   "courses": [
+    {
+     "id": "2bbd80e103ec4d257d34",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "de058aa11cc46f511907",
+     "name": "CSC275 Computer Networks",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 067",
+   "user": "teacher.067",
+   "courses": [
+    {
+     "id": "c18e0c30e5069a8fde92",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 068",
+   "user": "teacher.068",
+   "courses": [
+    {
+     "id": "c74f39950533567c7c8d",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "ace6d843c34883fc3628",
+     "name": "CYC205 Introduction to Cyber Security Lab",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 069",
+   "user": "teacher.069",
+   "courses": [
+    {
+     "id": "0ba47ee4f8a201b83354",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "cd1de4fe4aee284b0c5e",
+     "name": "CSC232 Information Security Lab",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "efc6eb213d6ed1606561",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "c055b3c5ac5ed2c481f6",
+     "name": "CSC303 Mobile Application Development Lab",
+     "batch": "SP24-BCS",
+     "group": "A",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 070",
+   "user": "teacher.070",
+   "courses": [
+    {
+     "id": "e38592f1afbfbec46a81",
+     "name": "CYC303 Digital Forensics",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "81016ff55fd404a7f81a",
+     "name": "MTH231 Linear Algebra",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "a2dfc1c875b75c1ab278",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "1e2f52c9740d418fe91a",
+     "name": "CSE325 Software Construction and Development",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "abdfd42368d061ed7236",
+     "name": "CSC241 Object Oriented Programming Lab",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 071",
+   "user": "teacher.071",
+   "courses": [
+    {
+     "id": "4e6d134285ca755e85fd",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "52dd6be242f509b0dc57",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 072",
+   "user": "teacher.072",
+   "courses": [
+    {
+     "id": "c997c3e10e4f5537c326",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "a2c216cf8ccb05e6c147",
+     "name": "CSC232 Information Security",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 073",
+   "user": "teacher.073",
+   "courses": [
+    {
+     "id": "9d3d662b8f603718ca23",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "e0a7ed73bb73d5340370",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "FA22-BCT",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "93f54dd63b9e4f88685e",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BCS",
+     "group": "B",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "7f7834b5286a9b2ef8cb",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "63eeb6f4a5c1c5b52c1c",
+     "name": "CSC270 Database Systems Lab",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 074",
+   "user": "teacher.074",
+   "courses": [
+    {
+     "id": "994a83001e2959527e78",
+     "name": "CSC418 DevOps for Cloud Computing",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "c623511eaad6b42f3b61",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 075",
+   "user": "teacher.075",
+   "courses": [
+    {
+     "id": "6e5b741e391244810bd7",
+     "name": "AIC270 Programming for Artificial Intelligence",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "711143d166c9e76c27bf",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA24-BAI",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b90073c31287e786c4d6",
+     "name": "CSC241 Object Oriented Programming Lab",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 1",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "8cdbaea1624493ce5495",
+     "name": "DSC300 Statistical Methods in Data Science",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "a5fd24b4db76e05aaf17",
+     "name": "CSE305 Software Requirement Engineering",
+     "batch": "SP25-BSE",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 076",
+   "user": "teacher.076",
+   "courses": [
+    {
+     "id": "b13326ceb1a8a81074ed",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "6defa4bbbb4de515d6f9",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "0c2db1338ce9c202ec3b",
+     "name": "AIC380 Artificial Neural Network and Deep Learning Lab",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "c77ca58807e40af4354f",
+     "name": "ECO484 Project Planning and Monitoring",
+     "batch": "FA22-BAI",
+     "group": "",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "4cb935008cb64ba33f4d",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 077",
+   "user": "teacher.077",
+   "courses": [
+    {
+     "id": "793ea9786f4fc11eeec2",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "ef72b9f2ab10711f0488",
+     "name": "CSC275 Computer Networks Lab",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "57b3dbd30076db4f19c6",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "445d8088cd61fd43248f",
+     "name": "CSC262 Artificial Intelligence",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 078",
+   "user": "teacher.078",
+   "courses": [
+    {
+     "id": "03678a1f533537ecfbd3",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 23",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 079",
+   "user": "teacher.079",
+   "courses": [
+    {
+     "id": "01cabd164da0eba8aa9e",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "f0fe143abc28978ede34",
+     "name": "AIC380 Artificial Neural Networks and Deep Learning Lab",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "d82a7e2416661c2fc48d",
+     "name": "CSC325 Computer Organization and Assembly Language Lab",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "d45e411d3a5579683b0c",
+     "name": "CSC302 Software Quality Engineering",
+     "batch": "FA23-BSE",
+     "group": "B",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "4bd6db8e4d7f0bad1b74",
+     "name": "HUM162 Fehm-e-Quran II",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 29",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 080",
+   "user": "teacher.080",
+   "courses": [
+    {
+     "id": "739454ef69adc98427de",
+     "name": "CSC270 Database Systems Lab",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "0cc9d9412ae291362c4e",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "2c8acff31676d9bfd207",
+     "name": "AIC365 Natural Language Processing Lab",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "694db500d497d9f29f2c",
+     "name": "AIC354 Machine Learning Fundamentals",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 081",
+   "user": "teacher.081",
+   "courses": [
+    {
+     "id": "c73a33df950b7a3a0e15",
+     "name": "CSC325 Computer Organization & Assembly Language Lab",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 2,
+       "time": "10:00"
+      },
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "1c232c0baf490a65d2e1",
+     "name": "CSC303 Mobile Application Development Lab",
+     "batch": "SP24-BCS",
+     "group": "B",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 082",
+   "user": "teacher.082",
+   "courses": [
+    {
+     "id": "28ab3d5b7d2f06d65340",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b6808a0a90e003473652",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "4e487627f30b4915945b",
+     "name": "MTH091 Pre-Calculus I",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "9723047799c708178de5",
+     "name": "CSC241 Object Oriented Programming",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "73b063bed7ac33d6e9b3",
+     "name": "CSC303 Mobile Application Development Lab",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 083",
+   "user": "teacher.083",
+   "courses": [
+    {
+     "id": "17e402ba025f6cf02167",
+     "name": "CSC303 Mobile Application Development Lab",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "40a161fe94c0a038e14d",
+     "name": "CSC325 Computer Organization and Assembly Language",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "06130b992b3a335cf9f0",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "ba0bbd72af1bbebb5396",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "3dcebaafbf90ebe6fe64",
+     "name": "CSC334 Parallel and Distributed Computing (DevOps)",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 084",
+   "user": "teacher.084",
+   "courses": [
+    {
+     "id": "827302a5aa710b3b7fa3",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "aa54869e41d110a64fc0",
+     "name": "HUM104 Functional English",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "6cebddfb5909d9fdff18",
+     "name": "CSC210 Professional Practices",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "fc3fdbbcd7bf7e3d4152",
+     "name": "CSC301 Design and Analysis of Algorithms",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 085",
+   "user": "teacher.085",
+   "courses": [
+    {
+     "id": "c62dedbab74600b36593",
+     "name": "CYC367 Security Analytics and Machine Learning Lab",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "4aecb16398a38bf9a756",
+     "name": "CSC323 Operating Systems Lab",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "6e4c7807307ba7fa74ae",
+     "name": "ECO484 Project Planning and Monitoring",
+     "batch": "FA22-BCT",
+     "group": "",
+     "room": "Room 23",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "1f4ec150b41787e5a622",
+     "name": "MTH231 Linear Algebra",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "59ab5f49804800f71a61",
+     "name": "CSE325 Software Construction and Development Lab",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 6",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 086",
+   "user": "teacher.086",
+   "courses": [
+    {
+     "id": "af08dc25ffe7f5527b1f",
+     "name": "CSE325 Software Construction and Development",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "49a9f4201bad63fbf724",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 087",
+   "user": "teacher.087",
+   "courses": [
+    {
+     "id": "415928c6d4cb36d46068",
+     "name": "CSC275 Computer Networks",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 088",
+   "user": "teacher.088",
+   "courses": [
+    {
+     "id": "a55367b975b536e3ab83",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 5,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 089",
+   "user": "teacher.089",
+   "courses": [
+    {
+     "id": "601e45986e0aeddc1e28",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "BSCS",
+     "group": "1R",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "cc704a804dd72b9114ec",
+     "name": "CSC241 Object Oriented Programming Lab",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 090",
+   "user": "teacher.090",
+   "courses": [
+    {
+     "id": "eb75a0f3714fd75ee57a",
+     "name": "CSC316 Advanced Database Systems",
+     "batch": "SP25-BCS",
+     "group": "B",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 091",
+   "user": "teacher.091",
+   "courses": [
+    {
+     "id": "0be99206f43a846ecc77",
+     "name": "CSC417 E-Commerce and Digital Marketing",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "82c03d4370245731106b",
+     "name": "BIO310 Introduction to Bioinformatics",
+     "batch": "SP26-BAI",
+     "group": "",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "824181d6fa113859c792",
+     "name": "HUM161 Fehm ul Quran I",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 092",
+   "user": "teacher.092",
+   "courses": [
+    {
+     "id": "39449e2b68ee6c81bd8d",
+     "name": "CSC410 Professional Practices",
+     "batch": "FA22-BDS",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "872c4c74f70a740fe872",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "7ae0b4d6acbf27917d2e",
+     "name": "CSC262 Artificial Intelligence Lab",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 093",
+   "user": "teacher.093",
+   "courses": [
+    {
+     "id": "1a238a28f8554733a185",
+     "name": "CSC211 Data Structures Lab",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "2340ef84204ef1856b06",
+     "name": "CSC302 Software Quality Engineering Lab",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "1d690d7f2e825f5ddf7a",
+     "name": "CSC275 Computer Networks",
+     "batch": "SP24-BCS",
+     "group": "AB",
+     "room": "Room 8",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "06010c0f0492a5e6bca0",
+     "name": "CSC334 Parallel and Distributed Computing",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "485f2b2bb8260a12e902",
+     "name": "CSC232 Information Security Lab",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 094",
+   "user": "teacher.094",
+   "courses": [
+    {
+     "id": "41403cc449c2330b90df",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "9fba41491f8b2f2491ed",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 15",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 095",
+   "user": "teacher.095",
+   "courses": [
+    {
+     "id": "de421c870efd03355b21",
+     "name": "HUM161 Fehm ul Quran I",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 21",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 096",
+   "user": "teacher.096",
+   "courses": [
+    {
+     "id": "77c09e3db38c122af092",
+     "name": "AIC378 Speech Processing",
+     "batch": "FA22-BAI",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "6d7cba6dc9ca18cd4c0b",
+     "name": "MTH262 Statistics and Probability Theory",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      },
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "b73167251d4881bf1c94",
+     "name": "DSC306 Data Mining Lab",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 097",
+   "user": "teacher.097",
+   "courses": [
+    {
+     "id": "befc41efc49a6ecd1d34",
+     "name": "CSC365 HCI and Computer Graphics Lab",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "64c3c57cc7ccc75309e0",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BDS",
+     "group": "",
+     "room": "Room 30",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "6840d1695efe36c049c2",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BSE",
+     "group": "A",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 098",
+   "user": "teacher.098",
+   "courses": [
+    {
+     "id": "03d23b1dcac3c0c23d8c",
+     "name": "CSC325 Computer Organization and Assembly Language",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 099",
+   "user": "teacher.099",
+   "courses": [
+    {
+     "id": "35af92374215f178d245",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "581298833c3e2c07b2a5",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 18",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "a9ec57b9758271241aee",
+     "name": "CSC325 Computer Organization and Assembly Language",
+     "batch": "FA24-BSE",
+     "group": "B",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 100",
+   "user": "teacher.100",
+   "courses": [
+    {
+     "id": "01c96f60ee88e7739169",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BDS",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "5ba1433f560ea6e28efb",
+     "name": "CSC270 Database Systems Lab",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "bde81be2c82679bda75a",
+     "name": "MTH231 Linear Algebra",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "8df5b614c940541d54aa",
+     "name": "HUM161 Fehm ul Quran I",
+     "batch": "FA26-BDS",
+     "group": "",
+     "room": "Room 39",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 101",
+   "user": "teacher.101",
+   "courses": [
+    {
+     "id": "840a682f1ecf1d2f4461",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BCS",
+     "group": "A",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 102",
+   "user": "teacher.102",
+   "courses": [
+    {
+     "id": "e0d47283df7972649c80",
+     "name": "AIC380 Artificial Neural Networks and Deep Learning Lab",
+     "batch": "FA23-BDS",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 103",
+   "user": "teacher.103",
+   "courses": [
+    {
+     "id": "49d67fba00e536371864",
+     "name": "CSC270 Database Systems Lab",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 2,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "c48c3dcb52a7a87b8ace",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "SP25-BCT",
+     "group": "",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "47ba15777d041179ed7c",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "SP24-BAI",
+     "group": "",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "45964825060c16ddf1eb",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 24",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 104",
+   "user": "teacher.104",
+   "courses": [
+    {
+     "id": "cbde8c522a0282a1ae79",
+     "name": "AIC365 Natural Language Processing",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 2",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      },
+      {
+       "day": 2,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 105",
+   "user": "teacher.105",
+   "courses": [
+    {
+     "id": "c544ba7eca84b5a841b5",
+     "name": "CYC365 Network Security Lab",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 106",
+   "user": "teacher.106",
+   "courses": [
+    {
+     "id": "7e3d868a572a0c918462",
+     "name": "MTH092 Pre-Calculus II",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 20",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "718374b806a3c659d856",
+     "name": "CSE303 Software Design and Architecture",
+     "batch": "FA24-BSE",
+     "group": "A",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "1773b28199cde3707983",
+     "name": "HUM222 Fundamentals of International Relations",
+     "batch": "FA26-BAI",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "27832a478e0cb3a790de",
+     "name": "CSC275 Computer Networks Lab",
+     "batch": "SP24-BDS",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "afe2385e8c7cba769387",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 22",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 107",
+   "user": "teacher.107",
+   "courses": [
+    {
+     "id": "e8fcf46db3ac3a43461b",
+     "name": "BIO310 Introduction to Bioinformatics Lab",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 40",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b7ee9b483002c09d26a2",
+     "name": "CSC334 Parallel and Distributed Computing (DevOps) Lab",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 19",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "f627033b5d96ef0c38ae",
+     "name": "CSC337 Advanced Web Technologies Lab",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "b3ca1ed959bfa1e93eb9",
+     "name": "CSC291 Software Engineering",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 4,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "0ac77efe185d5229bebf",
+     "name": "CSC365 HCI and Computer Graphics",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 108",
+   "user": "teacher.108",
+   "courses": [
+    {
+     "id": "fe0b3c039acdd89e3cd6",
+     "name": "CYC378 Penetration Testing Lab",
+     "batch": "FA23-BCT",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "1b1bc81689a9792e96ee",
+     "name": "AIC354 Machine Learning Fundamentals Lab",
+     "batch": "SP24-BSE",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 109",
+   "user": "teacher.109",
+   "courses": [
+    {
+     "id": "082a282210ff60b0d618",
+     "name": "CYC303 Digital Forensics Lab",
+     "batch": "FA24-BCT",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 110",
+   "user": "teacher.110",
+   "courses": [
+    {
+     "id": "7f4d62c736fe749faba0",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "a7583b84a336b2398d81",
+     "name": "CSC312 Introduction to Computer Vision Lab",
+     "batch": "SP24-BCS",
+     "group": "B",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "7144df0902f4f4157ecd",
+     "name": "CSE356 Formal Methods",
+     "batch": "FA22-BSE",
+     "group": "",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "cbeb29d9cd24d9277be2",
+     "name": "MTH105 Multivariable Calculus",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 111",
+   "user": "teacher.111",
+   "courses": [
+    {
+     "id": "89cbb25fa6dc9067ae93",
+     "name": "CSE325 Software Construction and Development Lab",
+     "batch": "FA23-BSE",
+     "group": "A",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 4,
+       "time": "11:30"
+      },
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 112",
+   "user": "teacher.112",
+   "courses": [
+    {
+     "id": "4a866b1184f011715222",
+     "name": "EEE240 Fundamentals of Digital Logic Design Lab",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 5",
+     "slots": [
+      {
+       "day": 5,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "d1f0b162e4ed049d1305",
+     "name": "ECO484 Project Planning and Monitoring",
+     "batch": "FA22-BSE",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "5879b9e757f9af1f6dd4",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BCS",
+     "group": "B",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 1,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "766870694197a4a8d1ee",
+     "name": "CSC323 Operating Systems",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 12",
+     "slots": [
+      {
+       "day": 1,
+       "time": "10:00"
+      },
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 113",
+   "user": "teacher.113",
+   "courses": [
+    {
+     "id": "b97cd0a39b6b49d39c0e",
+     "name": "CSC325 Computer Organization & Assembly Language Lab",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 37",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "677a8cc1be228ef3e303",
+     "name": "HUM121 Technical and Business Writing",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "1dca85dbc5fb06c2cb47",
+     "name": "CSC101 Applications of Information and Communication Technologies Lab",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 38",
+     "slots": [
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "382395ba38f9b2d92b77",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BCT",
+     "group": "",
+     "room": "Room 34",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "2aaa7b711510f23b6fe7",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BCS",
+     "group": "A",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 2,
+       "time": "08:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 114",
+   "user": "teacher.114",
+   "courses": [
+    {
+     "id": "4ee41f551beea411a58f",
+     "name": "DSC306 Data Mining",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 3,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 115",
+   "user": "teacher.115",
+   "courses": [
+    {
+     "id": "38731dda3ba811cc70fb",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BAI",
+     "group": "",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      },
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "9a16fa91d0483acf58cb",
+     "name": "AIC456 Reinforcement Learning Lab",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      },
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 116",
+   "user": "teacher.116",
+   "courses": [
+    {
+     "id": "550b790b20578e49d7ef",
+     "name": "CSC325 Computer Organization and Assembly Language",
+     "batch": "FA24-BCS",
+     "group": "A",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "95f8577782bf156789d0",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 29",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 117",
+   "user": "teacher.117",
+   "courses": [
+    {
+     "id": "7c394c23dd7ec118e79f",
+     "name": "CSC336 Web Technologies",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "e8c65be0f90c64068ec8",
+     "name": "CSC365 HCI and Computer Graphics",
+     "batch": "FA23-BCS",
+     "group": "A",
+     "room": "Room 31",
+     "slots": [
+      {
+       "day": 2,
+       "time": "14:30"
+      },
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 118",
+   "user": "teacher.118",
+   "courses": [
+    {
+     "id": "d7750fab72302f139053",
+     "name": "EEE240 Fundamentals of Digital Logic Design",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 32",
+     "slots": [
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "04f14ed504f02f5ca1f8",
+     "name": "HUM430 French",
+     "batch": "FA22-BDS",
+     "group": "",
+     "room": "Room 14",
+     "slots": [
+      {
+       "day": 3,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "47bb65f97843ffda03eb",
+     "name": "CSC334 Parallel and Distributed Computing Lab",
+     "batch": "FA22-BCS",
+     "group": "B",
+     "room": "Room 25",
+     "slots": [
+      {
+       "day": 1,
+       "time": "14:30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 119",
+   "user": "teacher.119",
+   "courses": [
+    {
+     "id": "90d0fc239642e6deeec8",
+     "name": "CSC232 Information Security",
+     "batch": "SP25-BAI",
+     "group": "",
+     "room": "Room 36",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      },
+      {
+       "day": 3,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "ee4732e872aa9cad6960",
+     "name": "MTH104 Calculus and Analytic Geometry",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 3,
+       "time": "14:30"
+      },
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "f4187a688c1723bd7891",
+     "name": "CSC232 Information Security",
+     "batch": "SP25-BCS",
+     "group": "A",
+     "room": "Room 10",
+     "slots": [
+      {
+       "day": 5,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 120",
+   "user": "teacher.120",
+   "courses": [
+    {
+     "id": "99c342a7d8b5998a8103",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BCS",
+     "group": "A",
+     "room": "Room 16",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "2b45ddd831f471e0dc83",
+     "name": "CSC101 Applications of Information and Communication Technologies",
+     "batch": "FA26-BSE",
+     "group": "",
+     "room": "Room 26",
+     "slots": [
+      {
+       "day": 1,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "3f28b85f29150f68d4b4",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BCT",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 121",
+   "user": "teacher.121",
+   "courses": [
+    {
+     "id": "7d0fabe0fdca8590dd29",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BCS",
+     "group": "B",
+     "room": "Room 11",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    },
+    {
+     "id": "4ff3af4084695e9d8063",
+     "name": "CSC102 Discrete Structures",
+     "batch": "SP26-BSE",
+     "group": "",
+     "room": "Room 28",
+     "slots": [
+      {
+       "day": 4,
+       "time": "14:30"
+      }
+     ]
+    },
+    {
+     "id": "7fba547c6d5750049fab",
+     "name": "CSC417 E-Commerce and Digital Marketing Lab",
+     "batch": "SP25-BDS",
+     "group": "",
+     "room": "Room 4",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 122",
+   "user": "teacher.122",
+   "courses": [
+    {
+     "id": "0b73eb8f5d6f8859a2d5",
+     "name": "CSC211 Data Structures",
+     "batch": "FA25-BSE",
+     "group": "B",
+     "room": "Room 3",
+     "slots": [
+      {
+       "day": 2,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "10:00"
+      }
+     ]
+    },
+    {
+     "id": "5b492c4446ed12bb0987",
+     "name": "CYC390 Vulnerability Assessment and Reverse Engineering",
+     "batch": "SP24-BCT",
+     "group": "",
+     "room": "Room 17",
+     "slots": [
+      {
+       "day": 4,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 123",
+   "user": "teacher.123",
+   "courses": [
+    {
+     "id": "45696e7ec701e0ba23da",
+     "name": "CSC275 Computer Networks Lab",
+     "batch": "SP24-BCS",
+     "group": "A",
+     "room": "Room 33",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "e1f2c64fa47b564f06ee",
+     "name": "HUM430 French",
+     "batch": "FA22-BSE",
+     "group": "",
+     "room": "Room 29",
+     "slots": [
+      {
+       "day": 2,
+       "time": "13:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 124",
+   "user": "teacher.124",
+   "courses": [
+    {
+     "id": "c9208f5d81d014fea500",
+     "name": "AIC380 Artificial Neural Networks and Deep Learning",
+     "batch": "FA23-BAI",
+     "group": "",
+     "room": "Room 13",
+     "slots": [
+      {
+       "day": 5,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "db9f9535d903c5518d79",
+     "name": "CSC270 Database Systems",
+     "batch": "FA25-BCT",
+     "group": "",
+     "room": "Room 7",
+     "slots": [
+      {
+       "day": 3,
+       "time": "10:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Teacher 125",
+   "user": "teacher.125",
+   "courses": [
+    {
+     "id": "186b6968fa0ad7cb073c",
+     "name": "CSC441 Compiler Construction",
+     "batch": "FA23-BCS",
+     "group": "B",
+     "room": "Room 35",
+     "slots": [
+      {
+       "day": 3,
+       "time": "08:30"
+      }
+     ]
+    },
+    {
+     "id": "3bbd511f4341f1e3651b",
+     "name": "CSC103 Programming Fundamentals",
+     "batch": "FA26-BCS",
+     "group": "B",
+     "room": "Room 9",
+     "slots": [
+      {
+       "day": 5,
+       "time": "11:30"
+      }
+     ]
+    },
+    {
+     "id": "409f29b7864a2f48b348",
+     "name": "CSC336 Web Technologies Lab",
+     "batch": "FA24-BDS",
+     "group": "",
+     "room": "Room 27",
+     "slots": [
+      {
+       "day": 1,
+       "time": "11:30"
+      },
+      {
+       "day": 4,
+       "time": "11:30"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unassigned": [
+  {
+   "name": "CSC270 Database Systems Lab",
+   "section": "FA25-BSE B",
+   "slots": [
+    {
+     "day": 5,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC323 Operating Systems Lab",
+   "section": "FA24-BDS",
+   "slots": [
+    {
+     "day": 5,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC417 E-Commerce and Digital Marketing Lab",
+   "section": "SP25-BCT",
+   "slots": [
+    {
+     "day": 3,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC417 E-Commerce and Digital Marketing Lab",
+   "section": "SP25-BSE",
+   "slots": [
+    {
+     "day": 2,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC103 Programming Fundamentals Lab",
+   "section": "FA26-BDS",
+   "slots": [
+    {
+     "day": 5,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM162 Fehm-e-Quran II",
+   "section": "SP26-BAI",
+   "slots": [
+    {
+     "day": 2,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "HUM162 Fehm-e-Quran II",
+   "section": "SP26-BCS B",
+   "slots": [
+    {
+     "day": 2,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC101 Applications of Information and Communication Technologies",
+   "section": "BSCS 1R",
+   "slots": [
+    {
+     "day": 5,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC211 Data Structures Lab",
+   "section": "FA25-BCT",
+   "slots": [
+    {
+     "day": 1,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC302 Software Quality Engineering Lab",
+   "section": "FA23-BSE B",
+   "slots": [
+    {
+     "day": 2,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM434 Chinese",
+   "section": "FA22-BDS",
+   "slots": [
+    {
+     "day": 3,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC417 E-Commerce and Digital Marketing Lab",
+   "section": "SP25-BAI",
+   "slots": [
+    {
+     "day": 1,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC275 Computer Networks Lab",
+   "section": "SP24-BCS B",
+   "slots": [
+    {
+     "day": 4,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC101 Applications of Information and Communication Technologies Lab",
+   "section": "BSCS 1R",
+   "slots": [
+    {
+     "day": 3,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM162 Fehm-e-Quran II",
+   "section": "SP26-BCS A",
+   "slots": [
+    {
+     "day": 4,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC417 E-Commerce and Digital Marketing Lab",
+   "section": "SP25-BCS B",
+   "slots": [
+    {
+     "day": 5,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC232 Information Security Lab",
+   "section": "SP25-BSE",
+   "slots": [
+    {
+     "day": 1,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC316 Advanced Database Systems Lab",
+   "section": "SP25-BCS B",
+   "slots": [
+    {
+     "day": 1,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM162 Fehm-e-Quran II",
+   "section": "SP26-BSE",
+   "slots": [
+    {
+     "day": 5,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC103 Programming Fundamentals Lab",
+   "section": "FA26-BCT",
+   "slots": [
+    {
+     "day": 2,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC101 Applications of Information and Communication Technologies Lab",
+   "section": "FA26-BCS B",
+   "slots": [
+    {
+     "day": 4,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC103 Programming Fundamentals Lab",
+   "section": "FA26-BSE",
+   "slots": [
+    {
+     "day": 4,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC232 Information Security Lab",
+   "section": "SP25-BAI",
+   "slots": [
+    {
+     "day": 2,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM434 Chinese",
+   "section": "FA22-BCS",
+   "slots": [
+    {
+     "day": 5,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "HUM161 Fehm ul Quran I",
+   "section": "FA26-BCT",
+   "slots": [
+    {
+     "day": 5,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC211 Data Structures Lab",
+   "section": "FA25-BAI",
+   "slots": [
+    {
+     "day": 3,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC441 Compiler Construction Lab",
+   "section": "FA23-BCS A",
+   "slots": [
+    {
+     "day": 1,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC241 Object Oriented Programming Lab",
+   "section": "SP26-BSE",
+   "slots": [
+    {
+     "day": 5,
+     "time": "10:00"
+    }
+   ]
+  },
+  {
+   "name": "AIC365 Natural Language Processing Lab",
+   "section": "FA23-BDS",
+   "slots": [
+    {
+     "day": 3,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM434 Chinese",
+   "section": "FA22-BSE",
+   "slots": [
+    {
+     "day": 5,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC232 Information Security Lab",
+   "section": "SP25-BCS A",
+   "slots": [
+    {
+     "day": 2,
+     "time": "08:30"
+    }
+   ]
+  },
+  {
+   "name": "HUM434 Chinese",
+   "section": "FA22-BCT",
+   "slots": [
+    {
+     "day": 2,
+     "time": "13:00"
+    }
+   ]
+  },
+  {
+   "name": "CSC325 Computer Organization and Assembly Language Lab",
+   "section": "FA23-BDS",
+   "slots": [
+    {
+     "day": 4,
+     "time": "14:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC270 Database Systems Lab",
+   "section": "FA25-BDS",
+   "slots": [
+    {
+     "day": 3,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC241 Object Oriented Programming Lab",
+   "section": "SP26-BCT",
+   "slots": [
+    {
+     "day": 4,
+     "time": "11:30"
+    }
+   ]
+  },
+  {
+   "name": "CSC232 Information Security Lab",
+   "section": "SP25-BCS B",
+   "slots": [
+    {
+     "day": 2,
+     "time": "14:30"
+    }
+   ]
+  }
+ ]
+}
