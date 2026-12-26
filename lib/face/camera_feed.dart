@@ -17,8 +17,8 @@ abstract class CameraFeed {
   int get height;
   Widget preview();
 
-  /// With [cropped], wide sensors give a 4:3 picture.
-  Future<void> open({required bool front, bool cropped = false});
+  /// With [cropped], wide sensors give a 4:3 picture. [sharp] asks for Full HD, for faces further away.
+  Future<void> open({required bool front, bool cropped = false, bool sharp = false});
   Future<void> close();
 
   /// The newest picture, scaled. Null while there is none.
@@ -89,14 +89,14 @@ class PluginCamera implements CameraFeed {
   }
 
   @override
-  Future<void> open({required bool front, bool cropped = false}) async {
+  Future<void> open({required bool front, bool cropped = false, bool sharp = false}) async {
     await close();
     final serial = ++_serial;
     final cameras = await availableCameras();
     if (cameras.isEmpty) throw CameraException('NoCamera', 'No camera');
     final wanted = front ? CameraLensDirection.front : CameraLensDirection.back;
     final chosen = cameras.firstWhere((c) => c.lensDirection == wanted, orElse: () => cameras.first);
-    final camera = CameraController(chosen, ResolutionPreset.high,
+    final camera = CameraController(chosen, sharp ? ResolutionPreset.veryHigh : ResolutionPreset.high,
         enableAudio: false, imageFormatGroup: _apple ? ImageFormatGroup.bgra8888 : ImageFormatGroup.yuv420);
     try {
       await camera.initialize();

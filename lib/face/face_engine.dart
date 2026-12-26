@@ -51,9 +51,15 @@ class FaceEngine {
   Future<Map<String, Float32List>> _run(String model, Uint8List pixels, int size) =>
       device.runModel(model, pixels, [1, size, size, 3]);
 
-  Future<List<Face>> detect(Frame frame, {bool group = false, bool fast = false, PoseCheck? pose}) async {
+  /// With [near], small faces in the background of a group are left unread.
+  Future<List<Face>> detect(Frame frame, {bool group = false, bool near = false, bool fast = false, PoseCheck? pose}) async {
     await load();
     var boxes = await _tiny(frame, group ? 512 : pose != null && fast ? 224 : 320);
+    if (group) {
+      // The faces of a whole class are too small for the first look.
+      final closer = await _tiny(frame, 1280);
+      if (closer.length > boxes.length) boxes = closer;
+    }
     if (pose != null && fast && boxes.isEmpty) boxes = await _tiny(frame, 320);
     if (boxes.isEmpty && !fast) {
       if (!_detailed) await device.loadModel('ssd_mobilenetv1', compatible: compatible);
@@ -63,9 +69,9 @@ class FaceEngine {
     if (boxes.isEmpty) throw const AppError('No face found. Look toward the camera in even light.');
     if (!group && boxes.length != 1) throw const AppError('Keep one face in view.');
     // Limit the number of descriptors to avoid exhausting memory on a classroom photo.
-    if (boxes.length > 6) throw const AppError('Move closer. Scan up to six faces at a time.');
+    if (boxes.length > 20) throw const AppError('Move closer. Scan up to 20 faces at a time.');
     boxes.sort((a, b) => a.x.compareTo(b.x));
-    return [for (final box in boxes) await _read(frame, box, group ? 52 : 82, pose)];
+    return [for (final box in boxes) await _read(frame, box, group && !near ? 44 : 82, pose)];
   }
 
   /// The chance, from 0 to 1, that this is a real face and not a photo or a screen.

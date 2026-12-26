@@ -119,6 +119,28 @@ void main() {
     }, timeout: const Timeout(Duration(minutes: 5)));
   }
 
+  testWidgets('A row of twelve students 4 meters away is found and recognized', (_) async {
+    final engine = FaceEngine(device), picture = (jsonDecode(expectedFaces) as Map<String, dynamic>)['portrait'];
+    final one = Frame(picture['w'], picture['h'], Uint8List.fromList(gzip.decode(base64.decode(pictures['portrait']!))));
+    final known = (await engine.detect(one)).single.vector!;
+    const tall = 278, wide = 156;
+    final row = Frame(1920, 1080), small = one.square(tall);
+    row.pixels.fillRange(0, row.pixels.length, 120);
+    for (var i = 0; i < 12; i++) {
+      for (var y = 0; y < tall; y++) {
+        final at = ((y + 300) * 1920 + i * 160) * 3;
+        row.pixels.setRange(at, at + wide * 3, small, y * tall * 3);
+      }
+    }
+    final clock = Stopwatch()..start(), found = await engine.detect(row, group: true);
+    // ignore: avoid_print
+    print('Twelve faces in ${clock.elapsedMilliseconds} ms');
+    expect(found, hasLength(12));
+    for (final face in found) {
+      expect(scoreOf(face.vector!, known), greaterThan(.77));
+    }
+  }, timeout: const Timeout(Duration(minutes: 3)));
+
   testWidgets('The photo check gives the same chances as on a PC', (_) async {
     final engine = FaceEngine(device), all = jsonDecode(expectedFaces) as Map<String, dynamic>, picture = all['portrait'];
     await engine.load();

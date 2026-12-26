@@ -77,7 +77,7 @@ extension type Account(Json json) {
 
 /// The locked student check-in that is running.
 class Gate {
-  Gate(this.id, this.label, {required this.turn});
+  Gate(this.id, this.label, {this.front = true});
   final String id, label;
-  final bool turn;
+  final bool front;
 }

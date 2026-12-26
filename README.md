@@ -15,7 +15,7 @@ All names and records in the pictures and in this repository are samples.
 
 ## What it does
 
-- Attendance by hand, in bulk, by teacher scan, or by student self check-in with random head movements
+- Attendance by hand, in bulk, by teacher scan, or by student self check-in, for one student or several at once
 - Face detection and descriptors run on the phone with ONNX Runtime. Photos are not uploaded or saved. On the campus server, matching uses the numbers made from a face.
 - A second network looks for photos and screens held in front of the camera
 - Student sign-in, with how many classes can still be missed or must be attended
@@ -60,7 +60,7 @@ Without this file, release builds are signed with the Android debug key and are 
 | `lib/domain` | Register, attendance rules, reports, CSV, backup |
 | `lib/services` | Local accounts and records, campus server client, native bridge |
 | `lib/app` | App state, saving, sync, scanning |
-| `lib/face` | Camera frames, face detection, matching, head-turn check |
+| `lib/face` | Camera frames, face detection, matching |
 | `lib/ui` | Screens, sheets and widgets |
 | `lib/ui/dormant` | Tools the original contains but never links to |
 | `android/app/src/main` | Encrypted storage, pickers, files, printing, face models |
@@ -91,9 +91,9 @@ Adding the timetable again brings back its deleted courses, except for disabled 
 
 ## Photo and video check
 
-Student mode asks for three random head moves and a look straight ahead, all by the same face. The "head turn" teacher
-scan asks for one. A flat photo cannot make the moves. It does not stop everything: a live deepfake or a lucky replay
-can pass, and the phone, not the server, makes the check. `test/liveness_test.dart` covers it with simulated faces.
+Student mode takes one student or a small group. It takes two straight looks at each face, and a trained network looks for
+photos and screens without asking the student to move. It does not stop everything: a good photo or video can pass, so a
+teacher should watch the tablet.
 
 ## Version 6.4
 

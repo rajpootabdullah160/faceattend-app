@@ -8,7 +8,6 @@ import '../domain/trial.dart';
 import '../face/camera_feed.dart';
 import '../face/face_engine.dart';
 import '../face/frame.dart';
-import '../face/liveness.dart';
 import '../face/orbit.dart';
 import 'app.dart';
 
@@ -17,7 +16,7 @@ class ScanJob {
   ScanJob({required this.mode, required this.front, this.sid, this.pid, this.profile, this.out = false, //
       this.central = false, this.allocation, this.trial});
 
-  /// single, group, motion or enroll.
+  /// single, group or enroll.
   final String mode;
   bool front;
   final String? sid, pid;
@@ -30,16 +29,13 @@ class ScanJob {
   /// Set in an accuracy trial, where nothing is marked: who is really there.
   final ({String? expected, bool fake})? trial;
 
-  /// The head-turn check, once the first look is taken.
-  Liveness? live;
-  Face? get first => live?.start;
   bool busy = false;
   Orbit orbit = Orbit();
   bool get enrolling => mode == 'enroll';
 }
 
 class Match {
-  Match(this.index, this.face, this.person, this.detail, {required this.open});
+  Match(this.index, this.face, this.person, this.detail, {required this.open, required this.photo});
   final int index;
   final Face face;
   final Person? person;
@@ -47,6 +43,9 @@ class Match {
 
   /// Can be confirmed by the teacher.
   final bool open;
+
+  /// Looks like a photo or screen, so it is never selected together with the others.
+  final bool photo;
   bool checked = false;
 }
 
@@ -114,9 +113,7 @@ class Scanner extends ChangeNotifier {
   Future<void> startMedia() async {
     final token = ++_token, c = job;
     if (c == null) return;
-    c
-      ..live = null
-      ..busy = true;
+    c.busy = true;
     controls = ScanControls.none;
     matches = [];
     still = null;
@@ -125,7 +122,7 @@ class Scanner extends ChangeNotifier {
     notifyListeners();
     var models = false;
     try {
-      await feed.open(front: c.front);
+      await feed.open(front: c.front, sharp: c.mode == 'group');
       if (token != _token) return;
       showVideo = true;
       _say('Loading on-device face models…');
@@ -157,27 +154,22 @@ class Scanner extends ChangeNotifier {
   }
 
   void _ready([String message = '']) {
-    final c = job!, motion = c.mode == 'motion';
+    final c = job!;
     c.busy = false;
     still = null;
     matches = [];
     showVideo = showSwitch = true;
     showGuide = c.mode != 'group';
-    stage = motion ? (c.first != null ? 'Step 2 of 2' : 'Step 1 of 2') : 'Ready';
+    stage = 'Ready';
     controls = ScanControls.scan;
     _say(message.isNotEmpty
         ? message
-        : c.first != null
-        ? '${c.live!.prompt}, then scan again.'
         : c.mode == 'group'
-        ? 'Fit up to six faces in view with even lighting.'
+        ? 'Fit up to 20 faces in view, no more than 4 meters away. Hold the phone sideways for a row.'
         : 'Look straight ahead. Keep one face in view.');
   }
 
-  void retake() {
-    job!.live = null;
-    _ready();
-  }
+  void retake() => _ready();
 
   static final _known = RegExp(r'^(Keep |No face|Move |Views |Turn |Very |Could not save|Cannot read)');
 
@@ -186,7 +178,7 @@ class Scanner extends ChangeNotifier {
     if (c.busy || c.enrolling) return;
     if (!feed.active || feed.width == 0) return startMedia();
     c.busy = true;
-    final factor = min(1.0, (group ? 1120 : 760) / max(feed.width, feed.height));
+    final factor = min(1.0, (group ? 1920 : 760) / max(feed.width, feed.height));
     final frame = feed.grab((feed.width * factor).floor(), (feed.height * factor).floor());
     if (frame == null) {
       c.busy = false;
@@ -200,46 +192,32 @@ class Scanner extends ChangeNotifier {
     await _wait(65);
     if (token != _token) return;
     try {
-      var faces = await engine.detect(frame, group: group);
+      final faces = await engine.detect(frame, group: group);
       if (token != _token) return;
       if (!group && faces[0].vector == null) throw const AppError('Move closer and keep your face centered.');
-      final real = group ? 1.0 : await engine.live(frame, faces[0].box);
-      if (token != _token) return;
-      if (c.mode == 'motion') {
-        if (c.live == null && real < photoLimit) {
-          throw const AppError('Keep a real face in view. This looks like a photo or screen. '
-              'If it is wrong, use better light or mark by hand.');
-        }
-        final current = faces[0], live = c.live;
-        if (live == null) {
-          c.live = Liveness(current, count: 1, now: nowMs(), limit: 30000);
-          return _ready();
-        }
-        try {
-          live.accept(current, nowMs());
-        } catch (_) {
-          c.live = null;
-          rethrow;
-        }
-        if (!live.moved) throw AppError('Move further: ${live.prompt}, then scan again.');
-        faces = [current..vector = live.start.vector];
-        c.live = null;
+      final real = <Face, double>{};
+      for (final x in faces) {
+        if (x.vector == null) continue;
+        real[x] = await engine.live(frame, x.box);
+        if (token != _token) return;
       }
       final hits = <Face, String?>{};
       if (app.online) {
         final found = faces.where((x) => x.vector != null).toList();
-        if (found.isNotEmpty) {
-          final reply = await app.campusCall('identify', {'sid': c.sid, 'vectors': [for (final x in found) x.vector]});
+        // The campus server takes six faces in one request.
+        for (var at = 0; at < found.length; at += 6) {
+          final part = found.skip(at).take(6).toList();
+          final reply = await app.campusCall('identify', {'sid': c.sid, 'vectors': [for (final x in part) x.vector]});
           if (token != _token) return;
           final ids = reply['hits'] as List;
-          for (final (i, x) in found.indexed) {
+          for (final (i, x) in part.indexed) {
             x.vector = null;
             hits[x] = i < ids.length ? ids[i] as String? : null;
           }
         }
       }
-      if (c.trial != null) return _record(c.trial!, faces[0], hits, real);
-      _review(faces, hits, photo: real < photoLimit);
+      if (c.trial != null) return _record(c.trial!, faces[0], hits, real[faces[0]]!);
+      _review(faces, hits, {for (final x in faces) if ((real[x] ?? 1) < photoLimit) x});
     } catch (e) {
       if (token != _token) return;
       var message = messageOf(e);
@@ -266,7 +244,7 @@ class Scanner extends ChangeNotifier {
         '${real < photoLimit ? 'Looks like a photo or screen' : 'Looks like a real face'}. Scan again or go back.');
   }
 
-  void _review(List<Face> faces, Map<Face, String?> hits, {bool photo = false}) {
+  void _review(List<Face> faces, Map<Face, String?> hits, Set<Face> photos) {
     final c = job!, s = app.db.sessions[c.sid]!, students = [for (final id in s.ids) app.db.people[id]!];
     final seen = <String>{};
     matches = [];
@@ -295,20 +273,29 @@ class Scanner extends ChangeNotifier {
         if (person != null) person.roll,
         if (person != null && (score ?? 0) != 0) score!.toStringAsFixed(2),
         ?reason,
-        if (photo) 'May be a photo or screen',
-      ].join(' · '), open: person != null && reason == null));
+        if (photos.contains(face)) 'May be a photo or screen',
+      ].join(' · '), open: person != null && reason == null, photo: photos.contains(face)));
     }
     stage = 'Review';
     controls = ScanControls.review;
     c.busy = false;
-    _say(photo && canConfirm
-        ? 'This may be a photo or screen. Confirm only if the student is really here.'
+    final known = matches.where((m) => m.person != null).length;
+    final count = c.mode == 'group' ? 'Faces found: ${matches.length}. Recognized: $known. ' : '';
+    _say(count + (matches.any((m) => m.open && m.photo)
+        ? 'A face may be a photo or screen. Confirm only if the student is really here.'
         : canConfirm
         ? 'Check each name against the numbered face. Select only verified students.'
-        : 'No new marks. Try again or return to the register.');
+        : 'No new marks. Try again or return to the register.'));
   }
 
   bool get canConfirm => matches.any((m) => m.open);
+
+  void selectAll() {
+    for (final m in matches) {
+      if (m.open && !m.photo) m.checked = true;
+    }
+    notifyListeners();
+  }
 
   void toggle(Match m) {
     m.checked = !m.checked;
@@ -523,8 +510,8 @@ class Scanner extends ChangeNotifier {
     _prompt('Check-in paused', 'Return the tablet to your teacher.');
   }
 
-  /// Checks in one student after another. Only the authenticated service selects
-  /// the student, attendance state and time.
+  /// Checks in everyone who looks at the camera, alone or in a small group. Only the
+  /// authenticated service selects the students, attendance state and time.
   Future<void> runGate() async {
     stop();
     final current = ++_token, context = app.gate;
@@ -532,127 +519,134 @@ class Scanner extends ChangeNotifier {
     if (!live()) return;
     gateRetry = false;
     _prompt('Preparing camera', 'Hold the tablet upright in good light.');
-    Face? first;
-    List<double>? previous;
-    Liveness? check;
-    var firstAt = 0, previousAt = 0, misses = 0, failed = 0;
-    // Chances of a real face in the straight looks of this student.
-    final real = <double>[];
-    bool photo() => real.isNotEmpty && real.reduce((a, b) => a + b) / real.length < photoLimit;
-    void ask() => _prompt(check!.prompt, 'Move slowly and keep your face inside the oval.');
+    // Faces seen once, with the chance that they are real, and faces already answered.
+    var waiting = <({List<double> vector, double real, int at})>[];
+    final answered = <({List<double> vector, int at})>[];
+    var misses = 0;
     try {
-      await feed.open(front: true, cropped: true);
+      await feed.open(front: context!.front, cropped: true, sharp: true);
       if (!live()) return;
       showVideo = true;
       notifyListeners();
       await Future.wait([engine.load(), _wait(360)]);
       if (!live()) return;
-      _prompt('Look at the camera', 'Keep your face inside the oval.');
+      _prompt('Look at the camera', 'One student or a small group.');
       while (live()) {
-        await _wait(first != null ? 315 : 420);
+        await _wait(waiting.isNotEmpty ? 315 : 420);
         if (!live()) return;
         if (!feed.active || feed.width == 0) throw StateError('Camera stopped');
-        final scale = min(1.0, 760 / max(feed.width, feed.height));
-        final Face seen;
-        final double? look;
+        final scale = min(1.0, 1280 / max(feed.width, feed.height));
+        final ready = <({List<double> a, List<double> b})>[];
+        var far = 0, known = 0, photos = 0, held = 0;
         try {
           final frame = feed.grab((feed.width * scale).round(), (feed.height * scale).round())!;
-          seen = (await engine.detect(frame, fast: first == null && misses % 3 != 2)).first;
+          final faces = await engine.detect(frame, group: true, near: true, fast: misses % 3 != 2);
           if (!live()) return;
-          if (seen.vector == null) throw const AppError('Move closer');
-          look = seen.yaw.abs() <= .16 ? await engine.live(frame, seen.box) : null;
-          if (!live()) return;
+          final now = nowMs(), next = <({List<double> vector, double real, int at})>[];
+          waiting.removeWhere((x) => now - x.at > 10500);
+          answered.removeWhere((x) => now - x.at > 12000);
+          for (final seen in faces) {
+            final vector = seen.vector;
+            if (vector == null) {
+              far++;
+              continue;
+            }
+            // The photo check needs a straight look.
+            if (!(seen.yaw.abs() <= .16)) continue;
+            if (answered.any((x) => scoreOf(x.vector, vector) > .755)) {
+              known++;
+              continue;
+            }
+            final real = await engine.live(frame, seen.box);
+            if (!live()) return;
+            final same = waiting.where((x) => scoreOf(x.vector, vector) >= .745).toList()
+              ..sort((a, b) => scoreOf(b.vector, vector).compareTo(scoreOf(a.vector, vector)));
+            if (same.isEmpty) {
+              next.add((vector: vector, real: real, at: now));
+              held++;
+              continue;
+            }
+            waiting.remove(same.first);
+            if ((same.first.real + real) / 2 < photoLimit) {
+              photos++;
+            } else {
+              ready.add((a: same.first.vector, b: vector));
+            }
+          }
+          waiting = [...waiting, ...next];
         } catch (e) {
           if (!live()) return;
           misses++;
-          // A check in progress goes on. Its time limit still applies.
-          if (check == null) first = null;
-          previous = null;
+          waiting = [];
           final message = e is AppError ? e.message : '';
           if (message.startsWith('No face')) {
-            _prompt('Look at the camera', 'Keep your face inside the oval.');
-          } else if (message.startsWith('Keep one')) {
-            _prompt('One person at a time', 'Ask others to step out of view.', 'warn');
+            _prompt('Look at the camera', 'One student or a small group.');
           } else if (message.startsWith('Move closer')) {
-            _prompt('Move closer', 'Center your face and keep still.');
+            _prompt('Too many people', 'Come in smaller groups.', 'warn');
           } else if (misses > 3) {
             rethrow;
           }
           continue;
         }
         misses = 0;
-        if (previous != null && scoreOf(previous, seen.vector!) > .755 && nowMs() - previousAt < 12000) {
-          _prompt('Next student', 'Please step away from the camera.');
-          continue;
-        }
-        previous = null;
-        if (first == null) real.clear();
-        if (look != null) real.add(look);
-        if (context!.turn) {
-          try {
-            if (check == null) {
-              check = Liveness(seen, count: 3, now: nowMs());
-              first = seen;
-            } else {
-              check.accept(seen, nowMs());
-            }
-            if (check.complete && photo()) throw const AppError('A real face could not be confirmed. Use even light.');
-          } on AppError catch (e) {
-            final started = check != null;
-            check = first = null;
-            if (started && ++failed >= 3) {
-              failed = 0;
-              _prompt('See your teacher', 'The live check did not pass. Check-in resumes in 20 seconds.', 'warn');
-              await _wait(20000);
-            } else {
-              _prompt(started ? 'Try again' : 'Look at the camera', e.message, started ? 'warn' : '');
-              if (started) await _wait(1600);
-            }
-            continue;
+        if (ready.isEmpty) {
+          if (photos > 0) {
+            _prompt('See your teacher', 'A real face could not be confirmed.', 'warn');
+            await _wait(3000);
+          } else if (held > 0) {
+            _prompt('Hold still', 'Taking a second reading…');
+          } else if (known > 0) {
+            _prompt('Next students', 'Please step away from the camera.');
+          } else if (far > 0) {
+            _prompt('Move closer', 'Face the camera and keep still.');
+          } else {
+            _prompt('Look at the camera', 'Look straight ahead.');
           }
-          if (!check.complete) {
-            ask();
-            continue;
-          }
-          check = null;
-          failed = 0;
-        } else if (first == null || nowMs() - firstAt > 10500 || scoreOf(first.vector!, seen.vector!) < .745) {
-          first = seen;
-          firstAt = nowMs();
-          _prompt('Hold still', 'Taking a second reading…');
-          continue;
-        } else if (photo()) {
-          first = null;
-          _prompt('See your teacher', 'A real face could not be confirmed.', 'warn');
-          await _wait(3000);
           continue;
         }
         _prompt('Checking…', 'Wait for confirmation before moving away.');
-        try {
-          final reply = await app.rpc('hit', {'a': first!.vector, 'b': seen.vector});
-          if (!live()) return;
-          previous = seen.vector;
-          previousAt = nowMs();
-          switch (reply['status']) {
-            case 'review':
-              _prompt('See your teacher', 'Your existing record was left unchanged.', 'warn');
-            case 'duplicate':
-              _prompt('Already checked in', 'Attendance is already saved.', 'success');
-            case 'done':
-              _prompt('Done, ${reply['first']}!', 'Attendance saved. Please pass the tablet.', 'success');
-            default:
-              throw StateError('Invalid response');
+        final done = <String>[];
+        var before = 0, review = 0, unknown = 0;
+        for (final x in ready) {
+          try {
+            final reply = await app.rpc('hit', {'a': x.a, 'b': x.b});
+            if (!live()) return;
+            answered.add((vector: x.b, at: nowMs()));
+            switch (reply['status']) {
+              case 'review':
+                review++;
+              case 'duplicate':
+                before++;
+              case 'done':
+                done.add(reply['first'] as String);
+              default:
+                throw StateError('Invalid response');
+            }
+          } on AppError catch (e) {
+            if (!live()) return;
+            if (e.code != 'denied' || !RegExp('No clear match|scans differ').hasMatch(e.message)) rethrow;
+            unknown++;
           }
-          await _wait(2100);
-        } on AppError catch (e) {
-          if (!live()) return;
-          if (e.code != 'denied' || !RegExp('No clear match|scans differ').hasMatch(e.message)) rethrow;
-          _prompt('Try again', 'Use even light or ask the teacher to check your entry.', 'warn');
-          await _wait(1600);
         }
+        final rest = [
+          if (before > 0 && done.isNotEmpty) 'Already checked in: $before.',
+          if (review > 0 && done.isNotEmpty) 'See your teacher: $review.',
+          if (unknown > 0) 'Not recognized: $unknown.',
+          if (photos > 0) 'Not a real face: $photos.',
+        ].join(' ');
+        if (done.isNotEmpty) {
+          _prompt('Done, ${done.join(', ')}!', rest.isEmpty ? 'Attendance saved. Please pass the tablet.' : 'Attendance saved. $rest',
+              'success');
+        } else if (review > 0) {
+          _prompt('See your teacher', 'Your existing record was left unchanged. $rest'.trim(), 'warn');
+        } else if (before > 0) {
+          _prompt('Already checked in', 'Attendance is already saved. $rest'.trim(), 'success');
+        } else {
+          _prompt('Try again', 'Use even light or ask the teacher to check your entry.', 'warn');
+        }
+        await _wait(2100);
         if (!live()) return;
-        first = null;
-        _prompt('Next student', 'Center your face in the oval.');
+        _prompt('Next students', 'Look at the camera.');
       }
     } catch (e) {
       if (!live()) return;

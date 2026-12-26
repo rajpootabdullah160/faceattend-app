@@ -326,8 +326,8 @@ class App extends ChangeNotifier {
 
   // ---------------------------------------------------------------- Student mode
 
-  Future<void> startGate(Session s, {required bool turn}) async {
-    final next = Gate(s.id, db.courses[s.cid]!.title, turn: turn);
+  Future<void> startGate(Session s, {bool front = true}) async {
+    final next = Gate(s.id, db.courses[s.cid]!.title, front: front);
     checkEdit(s);
     final at = await requireCampus();
     await rpc('begin', {'sid': s.id, 'revision': me!.revision, 'at': ?at});

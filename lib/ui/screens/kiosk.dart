@@ -49,26 +49,18 @@ class _KioskPageState extends State<KioskPage> {
     final scan = app.scanner, size = Screen.of(context), vh = context.vh, big = size.width >= 600 && size.height >= 720;
     if (app.gate == null) return const SizedBox();
     final lying = size.width > size.height && size.height <= 610;
-    final side = big ? .19 : .13, edge = big ? .10 : .09;
     final height = lying ? 89 * vh : (54 * vh).clamp(210.0, 680.0);
     final stage = ClipRRect(
       borderRadius: BorderRadius.circular(30),
       child: Container(
         height: height,
         color: const Color(0xff10292c),
-        child: LayoutBuilder(builder: (context, box) => Stack(children: [
+        child: Stack(children: [
           if (scan.showVideo)
             Positioned.fill(
                 child: FittedBox(fit: BoxFit.cover, clipBehavior: Clip.hardEdge, child: scan.feed.preview())),
-          Positioned(
-            top: height * edge,
-            bottom: height * edge,
-            left: box.maxWidth * side,
-            right: box.maxWidth * side,
-            child: const CustomPaint(painter: DashedOval(Color(0xffd7fff0), shade: Color(0x55001712))),
-          ),
           const Positioned(top: 16, left: 15, child: Pill('Student mode', icon: 'lock')),
-        ])),
+        ]),
       ),
     );
     final name = Column(crossAxisAlignment: CrossAxisAlignment.start,
@@ -81,7 +73,7 @@ class _KioskPageState extends State<KioskPage> {
     final retry = scan.gateRetry
         ? Btn.small('Retry camera', scan.runGate, icon: 'refresh-cw', look: Look.secondary, inGate: true).centered
         : null;
-    const foot = Small('One person at a time · No photos saved', align: TextAlign.center);
+    const foot = Small('One student or a small group · No photos saved', align: TextAlign.center);
     final status = _Status(scan.gateTitle, scan.gateDetail, scan.gateKind, low: lying, big: big);
     if (lying) {
       return ConstrainedBox(

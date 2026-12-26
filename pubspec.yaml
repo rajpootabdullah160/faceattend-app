@@ -1,7 +1,7 @@
 name: faceattend
 description: "Student attendance with on-device face check-in."
 publish_to: 'none'
-version: 6.4.4+60404
+version: 6.4.8+60408
 
 environment:
   sdk: ^3.13.3

@@ -485,18 +485,18 @@ extension SessionSheets on App {
           s.date == today() ? const {'in': 'Check in', 'out': 'Check out'} : const {'in': 'Mark present · Rescan'},
           value: 'in'),
       Select('Scan mode', 'mode', const {
+        'group': 'Many students · up to 20',
         'single': 'One student',
-        'group': 'Small group · up to 6',
-        'motion': 'One student · head turn',
-      }, value: 'single'),
-      const Info('Review every match in person. Small groups are not checked for photos, and no check is perfect.',
+      }, value: 'group'),
+      Select('Camera', 'camera', const {'back': 'Back camera', 'front': 'Front camera'}, value: 'back'),
+      const Info('Review every match in person. Photos and screens are checked, but no check is perfect.',
           icon: 'triangle-alert', tone: Tone.amber),
       Tick('Everyone in view has agreed to this scan.', 'consent', required: true),
       const Submit('Open camera', icon: 'camera'),
     ], (f) async {
       if (f['consent'] != null) {
         await requireCampus();
-        scanner.launch(ScanJob(mode: f['mode']!, front: false, sid: s.id, out: f['out'] == 'out'));
+        scanner.launch(ScanJob(mode: f['mode']!, front: f['camera'] == 'front', sid: s.id, out: f['out'] == 'out'));
       }
     });
   }
@@ -534,16 +534,16 @@ extension SessionSheets on App {
           Small('$ready of ${s.ids.length} faces ready'),
         ])),
       ]),
-      const Info('Pass the tablet around. Each student looks at the front camera and waits for Done. '
+      const Info('Students look at the camera, alone or in a small group, and wait for Done. '
           'Only your password reopens the register.', icon: 'lock'),
       ...info,
-      Tick('Ask for random head moves to block photos and videos', 'turn', on: true),
+      Select('Camera', 'camera', const {'front': 'Front camera', 'back': 'Back camera'}, value: 'front'),
       Small('Supervise the tablet. Photos and screens are checked, but no check is perfect. Check all results before finishing. '
           '${online ? 'Face vectors go to your campus server.' : 'Matching runs on this tablet.'}'),
       Tick('I have permission to scan the participants.', 'consent', required: true),
       const Submit('Lock & start check-in', icon: 'lock-keyhole'),
     ], (f) async {
-      if (f['consent'] != null) await startGate(_open(this), turn: f['turn'] != null);
+      if (f['consent'] != null) await startGate(_open(this), front: f['camera'] != 'back');
     });
   }
 }

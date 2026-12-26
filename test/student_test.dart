@@ -115,7 +115,7 @@ Future<void> _story(App app, FakeDevice device) async {
   expect(app.area, _campus);
   final s = app.db.sessions[_open]!;
   device.place = {'lat': 33.70, 'lng': 73.1555, 'acc': 10.0};
-  await expectLater(app.startGate(s, turn: false), _error('outside the campus area'));
+  await expectLater(app.startGate(s), _error('outside the campus area'));
   // The service checks too, in case the app does not.
   await expectLater(app.rpc('begin', {'sid': s.id, 'revision': app.me!.revision}), throwsA(isA<AppError>()));
   await expectLater(app.rpc('begin', {'sid': s.id, 'revision': app.me!.revision, 'at': device.place}), throwsA(isA<AppError>()));
@@ -290,16 +290,56 @@ void main() {
     app.goBack();
     await settle();
 
-    await t.runAsync(() => app.startGate(app.db.sessions[_open]!, turn: false));
+    // Many students at once. A face that looks like a photo is left for the teacher to select.
+    faces
+      ..real = .97
+      ..others = [2, 9];
+    Future<List<(bool, bool)>> group() async {
+      await t.runAsync(() async => app.scanner.launch(ScanJob(mode: 'group', front: false, sid: _open)));
+      await settle();
+      expect(app.scanner.feed.front, isFalse);
+      await t.runAsync(app.scanner.capture);
+      await settle();
+      final all = find.text('Select all');
+      if (all.evaluate().isNotEmpty) await tap('Select all');
+      app.scanner.selectAll();
+      final got = [for (final m in app.scanner.matches) (m.open, m.checked)];
+      app.goBack();
+      await settle();
+      return got;
+    }
+
+    expect(await group(), [(true, true), (true, true), (false, false)]);
+    faces.flat = {0};
+    expect(await group(), [(true, true), (true, false), (false, false)]);
+    faces
+      ..flat = {}
+      ..others = []
+      ..real = .1;
+
+    await t.runAsync(() => app.startGate(app.db.sessions[_open]!));
     for (var i = 0; i < 30 && app.scanner.gateTitle != 'See your teacher'; i++) {
       await settle(120);
     }
     expect(app.scanner.gateTitle, 'See your teacher');
-    faces.real = .9;
-    for (var i = 0; i < 60 && !app.scanner.gateTitle.startsWith('Done'); i++) {
-      await settle(120);
+    // Three people together: a student, a photo of another student and a stranger.
+    Future<void> until(String title, String detail) async {
+      for (var i = 0; i < 90 && app.scanner.gateDetail != detail; i++) {
+        await settle(120);
+      }
+      expect((app.scanner.gateTitle, app.scanner.gateDetail), (title, detail));
     }
-    expect(app.scanner.gateTitle, 'Done, Student!');
+
+    faces
+      ..real = .9
+      ..others = [2, 9]
+      ..flat = {0};
+    await until('Done, Student!', 'Attendance saved. Not recognized: 1. Not a real face: 1.');
+    // The second student looks up. The first is not checked in again.
+    faces
+      ..others = [2]
+      ..flat = {};
+    await until('Done, Student!', 'Attendance saved. Please pass the tablet.');
     app.scanner.stop();
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 30));

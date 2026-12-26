@@ -4,7 +4,6 @@ import 'package:faceattend/core/app_error.dart';
 import 'package:faceattend/face/camera_feed.dart';
 import 'package:faceattend/face/face_engine.dart';
 import 'package:faceattend/face/frame.dart';
-import 'package:faceattend/face/orbit.dart';
 import 'package:flutter/widgets.dart';
 
 /// An evenly lit picture that is always there while open.
@@ -14,6 +13,7 @@ class FakeCamera implements CameraFeed {
   bool get active => _open;
   @override
   bool front = true;
+  bool sharp = false;
   @override
   int get width => _open ? 640 : 0;
   @override
@@ -21,7 +21,8 @@ class FakeCamera implements CameraFeed {
   @override
   Widget preview() => const SizedBox(width: 640, height: 640);
   @override
-  Future<void> open({required bool front, bool cropped = false}) async {
+  Future<void> open({required bool front, bool cropped = false, bool sharp = false}) async {
+    this.sharp = sharp;
     this.front = front;
     _open = true;
   }
@@ -42,8 +43,9 @@ class FakeFaces extends FaceEngine {
   FakeFaces(super.device);
   int? who;
 
-  /// What the screen asks for. Outside enrolment the person does exactly that.
-  String Function() asked = () => '';
+  /// The others in a group picture, to the right of [who].
+  List<int> others = [];
+
   int _step = 0;
 
   @override
@@ -57,20 +59,25 @@ class FakeFaces extends FaceEngine {
   }
 
   @override
-  Future<List<Face>> detect(Frame frame, {bool group = false, bool fast = false, PoseCheck? pose}) async {
+  Future<List<Face>> detect(Frame frame, {bool group = false, bool near = false, bool fast = false, PoseCheck? pose}) async {
     if (who == null) throw const AppError('No face found. Look toward the camera in even light.');
-    final step = _step++ % 10, i = pose != null ? step : 1 + directions.indexWhere((d) => asked().startsWith(d));
+    final step = _step++ % 10, i = pose != null ? step : 0;
     final a = (i - 1) * pi / 4, still = i == 0 || i == 9;
     const box = Box(200, 200, 240, 240);
     final yaw = still ? 0.0 : -sin(a) * .12, pitch = still ? 0.0 : -cos(a) * .09;
     final face = Face(box, yaw: yaw, pitch: pitch);
-    return [Face(box, vector: vector(who!, _step), yaw: yaw, pitch: pitch, slot: pose?.call(face))];
+    return [Face(box, vector: vector(who!, _step), yaw: yaw, pitch: pitch, slot: pose?.call(face)),
+      if (group)
+        for (final (i, x) in others.indexed) Face(Box(200.0 + 9 * (i + 1), 200, 60, 60), vector: vector(x, _step))];
   }
 
   /// What the photo check says about whoever is there.
   double real = .97;
+
+  /// Places in [others] that hold up a photo.
+  Set<int> flat = {};
   @override
-  Future<double> live(Frame frame, Box face) async => real;
+  Future<double> live(Frame frame, Box face) async => flat.contains((face.x - 200) ~/ 9 - 1) ? .1 : real;
 
   void enter(int person) {
     who = person;

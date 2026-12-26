@@ -45,8 +45,7 @@ class _CameraPageState extends State<CameraPage> {
           Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             H3(person?.name ?? db.courses[db.sessions[job.sid]!.cid]!.name),
             Small(person?.roll ?? switch (job.mode) {
-              'group' => 'Small group',
-              'motion' => 'Head-turn prompt',
+              'group' => 'Many students',
               _ => 'Single student',
             }),
           ]),
@@ -120,11 +119,10 @@ class _CameraPageState extends State<CameraPage> {
     ScanControls.none => const SizedBox(),
     ScanControls.retry => Btn('Retry', scan.startMedia, icon: 'refresh-cw', full: true),
     ScanControls.retryCamera => Btn('Retry camera', scan.startMedia, icon: 'camera', full: true),
-    ScanControls.scan => Stacked(gap: 0, [
-      Btn('Scan now', scan.capture, icon: 'scan-face', full: true),
-      if (job.first != null) Btn.text('Start over', scan.retake, full: true).pad(top: 14),
-    ]),
+    ScanControls.scan => Btn('Scan now', scan.capture, icon: 'scan-face', full: true),
     ScanControls.review => Stacked(gap: 8, [
+      if (scan.matches.where((m) => m.open && !m.photo).length > 1)
+        Btn('Select all', scan.selectAll, icon: 'list-checks', look: Look.secondary, full: true),
       if (scan.canConfirm)
         Btn(job.out ? 'Confirm check-out' : 'Confirm check-in', scan.accept, icon: 'check', full: true),
       Btn('Scan again', scan.retake, icon: 'refresh-cw', look: Look.secondary, full: true),

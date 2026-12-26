@@ -218,13 +218,15 @@ void main() {
     faces.who = null;
     await tapTick('consent');
     await tap('Lock & start check-in');
-    faces.asked = () => app.scanner.gateTitle;
     expect(app.gate, isNotNull);
     expect(device.calls.last, 'kiosk true');
-    await sees('Keep your face inside the oval.');
+    await sees('One student or a small group.');
     lacks('Bilal');
-    faces.enter(1);
+    faces
+      ..enter(1)
+      ..others = [5];
     await sees('Done, Aisha!');
+    faces.others = [];
     faces.enter(5);
     await sees('Try again');
     final refused = await t.runAsync(() async {
@@ -252,32 +254,23 @@ void main() {
     // ------------------------------------------------ Teacher scan
     await tap('Teacher scan');
     await tapTick('consent');
+    await choose('camera', 'Front camera');
     await tap('Open camera');
-    faces.enter(2);
+    expect(app.scanner.feed.front, isTrue);
+    // More faces than the campus server takes in one request. The known one comes last.
+    faces
+      ..enter(10)
+      ..others = [11, 12, 13, 14, 15, 16, 2];
     await tap('Scan now');
+    expect(app.scanner.matches, hasLength(8));
+    expect((app.scanner.feed as FakeCamera).sharp, isTrue);
+    await sees('Faces found: 8. Recognized: 1.');
     await sees('Confirm check-in');
     await tap('Zain Malik');
     await tap('Confirm check-in');
     app.goBack();
     await settle();
     await sees('2 here · 0 absent');
-
-    // The head-turn scan refuses a face that does not move.
-    await tap('Teacher scan');
-    await choose('mode', 'One student · head turn');
-    await tapTick('consent');
-    await tap('Open camera');
-    faces.asked = () => '';
-    await tap('Scan now');
-    await sees('Step 2 of 2');
-    await tap('Scan now');
-    await sees('Move further');
-    final move = app.scanner.hint.replaceFirst('Move further: ', '');
-    faces.asked = () => move;
-    await tap('Scan now');
-    await sees('Already checked in');
-    app.goBack();
-    await settle();
 
     app.editMark(ids[1]);
     await settle();
